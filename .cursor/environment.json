@@ -1,0 +1,17 @@
+{
+  "name": "node-js-getting-started",
+  "install": "npm install",
+  "terminals": [
+    {
+      "name": "web",
+      "command": "npm start",
+      "description": "Express dev server (renders the home page on http://localhost:5000)."
+    }
+  ],
+  "ports": [
+    {
+      "name": "web",
+      "port": 5000
+    }
+  ]
+}
